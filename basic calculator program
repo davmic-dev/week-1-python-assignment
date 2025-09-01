@@ -1,0 +1,25 @@
+# Simple calculator program
+
+# Ask the user for input
+num1 = float(input("15"))
+num2 = float(input("6 "))
+operation = input("+, -, *, / ")
+
+# Perform the chosen operation
+if operation == '+':
+    result = num1 + num2
+    print(f"{15} + {6} = {result}")
+elif operation == '-':
+    result = 15 - 6
+    print(f"{15} - {6} = {result}")
+elif operation == '*':
+    result = 15 * 6
+    print(f"{15} * {6} = {result}")
+elif operation == '/':
+    if num6 != 0:
+        result = 15 / 6
+        print(f"{15} / {6} = {result}")
+    else:
+        print("Error: Division by zero is not allowed.")
+else:
+    print("Invalid operation. Please enter one of +, -, *, /.")
